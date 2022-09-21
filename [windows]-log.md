@@ -1,3 +1,13 @@
+The specific save path (app_path) diff osx.
+
+## Ex
+- osx: 
+    - ./fyne-cross/dist/darwin/demo.app/Contents/MacOs/app
+    - ./fyne-cross/dist/darwin/demo.app/Contents/Resources/log
+- win: 
+    - ./fyne-cross/dist/windows/app.exe
+    - ./fyne-cross/dist/windows/Resources/log
+
 ```
 time="2022-09-21 11:17:58" level=info msg="Load font setting from: resources/fonts/STHeiti Light.ttc" func=appconsole/module.LoadFont file="appconsole/module/load_fonts.go:42"
 time="2022-09-21 11:17:58" level=info msg="env: prod" func="appconsole/config.(*EnvConfig).Show" file="appconsole/config/config.go:76"
